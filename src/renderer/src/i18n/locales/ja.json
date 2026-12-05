@@ -30840,5 +30840,10 @@
     "itemNeedsYou": "要対応",
     "accessContextExpires": "アクセスリクエスト · {{source}} · 残り {{left}}",
     "toDo": "要対応"
+  },
+  "workspaceCleanup": {
+    "removal": {
+      "gitUnconfirmed": "Git で確認できなかったため、クリーンアップは完了しませんでした"
+    }
   }
 }

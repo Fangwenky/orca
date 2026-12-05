@@ -32263,5 +32263,10 @@
     "itemNeedsYou": "Ждёт вас",
     "accessContextExpires": "Запрос доступа · {{source}} · Истекает через {{left}}",
     "toDo": "К действию"
+  },
+  "workspaceCleanup": {
+    "removal": {
+      "gitUnconfirmed": "Не удалось выполнить проверку через Git, поэтому очистка не завершилась"
+    }
   }
 }

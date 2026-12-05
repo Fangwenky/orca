@@ -31472,5 +31472,10 @@
     "itemNeedsYou": "需要你",
     "accessContextExpires": "访问请求 · {{source}} · {{left}} 后过期",
     "toDo": "待办"
+  },
+  "workspaceCleanup": {
+    "removal": {
+      "gitUnconfirmed": "无法通过 Git 确认，因此未能完成清理"
+    }
   }
 }

@@ -31680,5 +31680,10 @@
     "itemNeedsYou": "Sizi bekliyor",
     "accessContextExpires": "Erişim isteği · {{source}} · {{left}} içinde sona erer",
     "toDo": "Yapılacak"
+  },
+  "workspaceCleanup": {
+    "removal": {
+      "gitUnconfirmed": "Git ile doğrulama yapılamadığı için temizleme tamamlanamadı"
+    }
   }
 }

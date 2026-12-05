@@ -31614,5 +31614,10 @@
     "itemNeedsYou": "확인 필요",
     "accessContextExpires": "액세스 요청 · {{source}} · {{left}} 후 만료",
     "toDo": "할 일"
+  },
+  "workspaceCleanup": {
+    "removal": {
+      "gitUnconfirmed": "Git에서 확인할 수 없어 정리를 완료하지 못했습니다"
+    }
   }
 }
